@@ -1,0 +1,1227 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Admin",
+      "email": "admin@test.com",
+      "password": "admin123",
+      "role": "admin"
+    },
+    {
+      "email": "mina@gmail.com",
+      "password": "mina123",
+      "role": "user",
+      "createdAt": "2026-01-18T15:20:47.601Z",
+      "id": 2
+    },
+    {
+      "email": "ema@gmail.com",
+      "password": "emaa",
+      "role": "user",
+      "createdAt": "2026-01-19T13:56:40.060Z",
+      "id": 3
+    }
+  ],
+  "expenses": [],
+  "categories": [
+    {
+      "id": 1,
+      "name": "Hrana"
+    },
+    {
+      "id": 2,
+      "name": "Prevoz"
+    },
+    {
+      "id": 3,
+      "name": "Stan"
+    }
+  ],
+  "activityLogs": [
+    {
+      "actorEmail": "admin@test.com",
+      "action": "CREATE_EXPENSE",
+      "entity": "expense",
+      "entityId": 2,
+      "createdAt": "2026-01-18T14:42:17.591Z",
+      "id": 1
+    },
+    {
+      "actorEmail": "admin@test.com",
+      "action": "UPDATE_EXPENSE",
+      "entity": "expense",
+      "entityId": 2,
+      "createdAt": "2026-01-18T14:42:41.453Z",
+      "id": 2
+    },
+    {
+      "actorEmail": "admin@test.com",
+      "action": "DELETE_EXPENSE",
+      "entity": "expense",
+      "entityId": 2,
+      "createdAt": "2026-01-18T14:42:43.320Z",
+      "id": 3
+    },
+    {
+      "actorEmail": "mina@gmail.com",
+      "action": "CREATE_EXPENSE",
+      "entity": "expense",
+      "entityId": 1,
+      "createdAt": "2026-01-18T15:21:22.932Z",
+      "id": 4
+    },
+    {
+      "actorEmail": "mina@gmail.com",
+      "action": "UPDATE_EXPENSE",
+      "entity": "expense",
+      "entityId": 1,
+      "createdAt": "2026-01-18T15:21:29.861Z",
+      "id": 5
+    },
+    {
+      "actorEmail": "amin@gmail.com",
+      "action": "CREATE_EXPENSE",
+      "entity": "expense",
+      "entityId": 2,
+      "createdAt": "2026-01-18T15:22:28.224Z",
+      "id": 6
+    },
+    {
+      "actorEmail": "admin@test.com",
+      "action": "CREATE_EXPENSE",
+      "entity": "expense",
+      "entityId": 3,
+      "createdAt": "2026-01-18T16:18:39.775Z",
+      "id": 7
+    },
+    {
+      "actorEmail": "admin@test.com",
+      "action": "UPDATE_EXPENSE",
+      "entity": "expense",
+      "entityId": 3,
+      "createdAt": "2026-01-18T16:18:47.560Z",
+      "id": 8
+    },
+    {
+      "actorEmail": "admin@test.com",
+      "action": "DELETE_EXPENSE",
+      "entity": "expense",
+      "entityId": 1,
+      "createdAt": "2026-01-18T16:18:48.704Z",
+      "id": 9
+    },
+    {
+      "actorEmail": "admin@test.com",
+      "action": "CREATE_EXPENSE",
+      "entity": "expense",
+      "entityId": 1,
+      "createdAt": "2026-01-18T16:19:07.873Z",
+      "id": 10
+    },
+    {
+      "actorEmail": "admin@test.com",
+      "action": "CREATE_EXPENSE",
+      "entity": "expense",
+      "entityId": 2,
+      "createdAt": "2026-01-18T16:19:19.812Z",
+      "id": 11
+    },
+    {
+      "actorEmail": "admin@test.com",
+      "action": "DELETE_EXPENSE",
+      "entity": "expense",
+      "entityId": 1,
+      "createdAt": "2026-01-18T16:19:21.164Z",
+      "id": 12
+    },
+    {
+      "actorEmail": "admin@test.com",
+      "action": "CREATE_EXPENSE",
+      "entity": "expense",
+      "entityId": 1,
+      "createdAt": "2026-01-18T16:22:40.849Z",
+      "id": 13
+    },
+    {
+      "actorEmail": "admin@test.com",
+      "action": "CREATE_EXPENSE",
+      "entity": "expense",
+      "entityId": 2,
+      "createdAt": "2026-01-18T16:22:51.175Z",
+      "id": 14
+    },
+    {
+      "actorEmail": "admin@test.com",
+      "action": "DELETE_EXPENSE",
+      "entity": "expense",
+      "entityId": 1,
+      "createdAt": "2026-01-18T16:22:52.435Z",
+      "id": 15
+    },
+    {
+      "actorEmail": "admin@test.com",
+      "action": "CREATE_EXPENSE",
+      "entity": "expense",
+      "entityId": 1,
+      "createdAt": "2026-01-18T16:35:30.892Z",
+      "id": 16
+    },
+    {
+      "actorEmail": "admin@test.com",
+      "action": "CREATE_EXPENSE",
+      "entity": "expense",
+      "entityId": 2,
+      "createdAt": "2026-01-18T16:35:40.287Z",
+      "id": 17
+    },
+    {
+      "actorEmail": "admin@test.com",
+      "action": "DELETE_EXPENSE",
+      "entity": "expense",
+      "entityId": 1,
+      "createdAt": "2026-01-18T16:35:43.373Z",
+      "id": 18
+    },
+    {
+      "actorEmail": "admin@test.com",
+      "action": "DELETE_EXPENSE",
+      "entity": "expense",
+      "entityId": 2,
+      "createdAt": "2026-01-18T16:35:44.937Z",
+      "id": 19
+    },
+    {
+      "actorEmail": "admin@test.com",
+      "action": "CREATE_EXPENSE",
+      "entity": "expense",
+      "entityId": 1,
+      "createdAt": "2026-01-18T16:35:53.412Z",
+      "id": 20
+    },
+    {
+      "actorEmail": "admin@test.com",
+      "action": "UPDATE_EXPENSE",
+      "entity": "expense",
+      "entityId": 1,
+      "createdAt": "2026-01-18T16:35:58.472Z",
+      "id": 21
+    },
+    {
+      "actorEmail": "admin@test.com",
+      "action": "CREATE_EXPENSE",
+      "entity": "expense",
+      "entityId": 2,
+      "createdAt": "2026-01-18T16:36:07.878Z",
+      "id": 22
+    },
+    {
+      "actorEmail": "admin@test.com",
+      "action": "UPDATE_EXPENSE",
+      "entity": "expense",
+      "entityId": 2,
+      "createdAt": "2026-01-18T16:36:14.031Z",
+      "id": 23
+    },
+    {
+      "actorEmail": "admin@test.com",
+      "action": "UPDATE_EXPENSE",
+      "entity": "expense",
+      "entityId": 1,
+      "createdAt": "2026-01-18T16:36:33.452Z",
+      "id": 24
+    },
+    {
+      "actorEmail": "admin@test.com",
+      "action": "CREATE_EXPENSE",
+      "entity": "expense",
+      "entityId": 3,
+      "createdAt": "2026-01-18T16:44:37.118Z",
+      "id": 25
+    },
+    {
+      "actorEmail": "admin@test.com",
+      "action": "DELETE_EXPENSE",
+      "entity": "expense",
+      "entityId": 1,
+      "createdAt": "2026-01-18T16:44:43.188Z",
+      "id": 26
+    },
+    {
+      "actorEmail": "admin@test.com",
+      "action": "DELETE_EXPENSE",
+      "entity": "expense",
+      "entityId": 3,
+      "createdAt": "2026-01-18T16:44:44.436Z",
+      "id": 27
+    },
+    {
+      "actorEmail": "admin@test.com",
+      "action": "CREATE_EXPENSE",
+      "entity": "expense",
+      "entityId": 1,
+      "createdAt": "2026-01-18T17:17:52.396Z",
+      "id": 28
+    },
+    {
+      "actorEmail": "admin@test.com",
+      "action": "CREATE_EXPENSE",
+      "entity": "expense",
+      "entityId": 2,
+      "createdAt": "2026-01-18T21:25:25.124Z",
+      "id": 29
+    },
+    {
+      "actorEmail": "admin@test.com",
+      "action": "CREATE_EXPENSE",
+      "entity": "expense",
+      "entityId": 3,
+      "createdAt": "2026-01-18T21:25:38.968Z",
+      "id": 30
+    },
+    {
+      "actorEmail": "admin@test.com",
+      "action": "UPDATE_EXPENSE",
+      "entity": "expense",
+      "entityId": 2,
+      "createdAt": "2026-01-18T21:25:44.830Z",
+      "id": 31
+    },
+    {
+      "actorEmail": "ema@gmail.com",
+      "action": "CREATE_EXPENSE",
+      "entity": "expense",
+      "entityId": 4,
+      "createdAt": "2026-01-19T13:57:05.135Z",
+      "id": 32
+    },
+    {
+      "actorEmail": "admin@test.com",
+      "action": "DELETE_EXPENSE",
+      "entity": "expense",
+      "entityId": 1,
+      "createdAt": "2026-01-19T14:13:21.069Z",
+      "id": 33
+    },
+    {
+      "actorEmail": "admin@test.com",
+      "action": "DELETE_EXPENSE",
+      "entity": "expense",
+      "entityId": 2,
+      "createdAt": "2026-01-19T14:13:21.746Z",
+      "id": 34
+    },
+    {
+      "actorEmail": "admin@test.com",
+      "action": "DELETE_EXPENSE",
+      "entity": "expense",
+      "entityId": 3,
+      "createdAt": "2026-01-19T14:13:22.224Z",
+      "id": 35
+    },
+    {
+      "actorEmail": "admin@test.com",
+      "action": "DELETE_EXPENSE",
+      "entity": "expense",
+      "entityId": 4,
+      "createdAt": "2026-01-19T14:13:22.660Z",
+      "id": 36
+    },
+    {
+      "actorEmail": "admin@test.com",
+      "action": "CREATE_EXPENSE",
+      "entity": "expense",
+      "entityId": 1,
+      "createdAt": "2026-01-19T14:13:49.537Z",
+      "id": 37
+    },
+    {
+      "actorEmail": "mina@gmail.com",
+      "action": "CREATE_EXPENSE",
+      "entity": "expense",
+      "entityId": 2,
+      "createdAt": "2026-01-19T14:41:47.127Z",
+      "id": 38
+    },
+    {
+      "actorEmail": "mina@gmail.com",
+      "action": "CREATE_EXPENSE",
+      "entity": "expense",
+      "entityId": 3,
+      "createdAt": "2026-01-19T14:51:45.907Z",
+      "id": 39
+    },
+    {
+      "actorEmail": "mina@gmail.com",
+      "action": "CREATE_EXPENSE",
+      "entity": "expense",
+      "entityId": 4,
+      "createdAt": "2026-01-19T14:51:59.192Z",
+      "id": 40
+    },
+    {
+      "actorEmail": "mina@gmail.com",
+      "action": "CREATE_EXPENSE",
+      "entity": "expense",
+      "entityId": 5,
+      "createdAt": "2026-01-19T14:52:09.476Z",
+      "id": 41
+    },
+    {
+      "actorEmail": "mina@gmail.com",
+      "action": "CREATE_EXPENSE",
+      "entity": "expense",
+      "entityId": 6,
+      "createdAt": "2026-01-19T14:52:54.757Z",
+      "id": 42
+    },
+    {
+      "actorEmail": "mina@gmail.com",
+      "action": "CREATE_EXPENSE",
+      "entity": "expense",
+      "entityId": 7,
+      "createdAt": "2026-01-19T22:40:37.391Z",
+      "id": 43
+    },
+    {
+      "actorEmail": "mina@gmail.com",
+      "action": "DELETE_EXPENSE",
+      "entity": "expense",
+      "entityId": 4,
+      "createdAt": "2026-01-19T22:41:07.670Z",
+      "id": 44
+    },
+    {
+      "actorEmail": "mina@gmail.com",
+      "action": "CREATE_EXPENSE",
+      "entity": "expense",
+      "entityId": 1,
+      "createdAt": "2026-01-19T22:41:33.106Z",
+      "id": 45
+    },
+    {
+      "actorEmail": "mina@gmail.com",
+      "action": "CREATE_EXPENSE",
+      "entity": "expense",
+      "entityId": 2,
+      "createdAt": "2026-01-19T22:41:53.999Z",
+      "id": 46
+    },
+    {
+      "actorEmail": "mina@gmail.com",
+      "action": "DELETE_EXPENSE",
+      "entity": "expense",
+      "entityId": 2,
+      "createdAt": "2026-01-19T22:41:55.470Z",
+      "id": 47
+    },
+    {
+      "actorEmail": "mina@gmail.com",
+      "action": "CREATE_EXPENSE",
+      "entity": "expense",
+      "entityId": 1,
+      "createdAt": "2026-01-19T22:42:12.260Z",
+      "id": 48
+    },
+    {
+      "actorEmail": "mina@gmail.com",
+      "action": "CREATE_EXPENSE",
+      "entity": "expense",
+      "entityId": 2,
+      "createdAt": "2026-01-19T22:42:23.816Z",
+      "id": 49
+    },
+    {
+      "actorEmail": "mina@gmail.com",
+      "action": "DELETE_EXPENSE",
+      "entity": "expense",
+      "entityId": 1,
+      "createdAt": "2026-01-19T22:42:25.302Z",
+      "id": 50
+    },
+    {
+      "actorEmail": "mina@gmail.com",
+      "action": "CREATE_EXPENSE",
+      "entity": "expense",
+      "entityId": 1,
+      "createdAt": "2026-01-19T22:48:08.639Z",
+      "id": 51
+    },
+    {
+      "actorEmail": "mina@gmail.com",
+      "action": "CREATE_EXPENSE",
+      "entity": "expense",
+      "entityId": 2,
+      "createdAt": "2026-01-19T22:48:19.551Z",
+      "id": 52
+    },
+    {
+      "actorEmail": "mina@gmail.com",
+      "action": "CREATE_EXPENSE",
+      "entity": "expense",
+      "entityId": 3,
+      "createdAt": "2026-01-19T22:48:35.420Z",
+      "id": 53
+    },
+    {
+      "actorEmail": "mina@gmail.com",
+      "action": "DELETE_EXPENSE",
+      "entity": "expense",
+      "entityId": 3,
+      "createdAt": "2026-01-19T22:48:38.302Z",
+      "id": 54
+    },
+    {
+      "actorEmail": "mina@gmail.com",
+      "action": "CREATE_EXPENSE",
+      "entity": "expense",
+      "entityId": 1,
+      "createdAt": "2026-01-19T22:50:08.778Z",
+      "id": 55
+    },
+    {
+      "actorEmail": "mina@gmail.com",
+      "action": "CREATE_EXPENSE",
+      "entity": "expense",
+      "entityId": 2,
+      "createdAt": "2026-01-19T22:50:15.834Z",
+      "id": 56
+    },
+    {
+      "actorEmail": "mina@gmail.com",
+      "action": "DELETE_EXPENSE",
+      "entity": "expense",
+      "entityId": 1,
+      "createdAt": "2026-01-19T22:50:18.463Z",
+      "id": 57
+    },
+    {
+      "actorEmail": "mina@gmail.com",
+      "action": "CREATE_EXPENSE",
+      "entity": "expense",
+      "entityId": 1,
+      "createdAt": "2026-01-19T22:52:21.100Z",
+      "id": 58
+    },
+    {
+      "actorEmail": "mina@gmail.com",
+      "action": "CREATE_EXPENSE",
+      "entity": "expense",
+      "entityId": 2,
+      "createdAt": "2026-01-19T22:52:32.791Z",
+      "id": 59
+    },
+    {
+      "actorEmail": "mina@gmail.com",
+      "action": "DELETE_EXPENSE",
+      "entity": "expense",
+      "entityId": 1,
+      "createdAt": "2026-01-19T22:52:35.456Z",
+      "id": 60
+    },
+    {
+      "actorEmail": "mina@gmail.com",
+      "action": "CREATE_EXPENSE",
+      "entity": "expense",
+      "entityId": 1,
+      "createdAt": "2026-01-20T01:11:00.957Z",
+      "id": 61
+    },
+    {
+      "actorEmail": "mina@gmail.com",
+      "action": "CREATE_EXPENSE",
+      "entity": "expense",
+      "entityId": 2,
+      "createdAt": "2026-01-20T01:11:08.246Z",
+      "id": 62
+    },
+    {
+      "actorEmail": "mina@gmail.com",
+      "action": "DELETE_EXPENSE",
+      "entity": "expense",
+      "entityId": 2,
+      "createdAt": "2026-01-20T01:11:10.148Z",
+      "id": 63
+    },
+    {
+      "actorEmail": "mina@gmail.com",
+      "action": "CREATE_EXPENSE",
+      "entity": "expense",
+      "entityId": 1,
+      "createdAt": "2026-01-20T01:11:43.142Z",
+      "id": 64
+    },
+    {
+      "actorEmail": "mina@gmail.com",
+      "action": "CREATE_EXPENSE",
+      "entity": "expense",
+      "entityId": 2,
+      "createdAt": "2026-01-20T01:11:53.825Z",
+      "id": 65
+    },
+    {
+      "actorEmail": "mina@gmail.com",
+      "action": "DELETE_EXPENSE",
+      "entity": "expense",
+      "entityId": 1,
+      "createdAt": "2026-01-20T01:12:00.114Z",
+      "id": 66
+    },
+    {
+      "actorEmail": "mina@gmail.com",
+      "action": "UPDATE_EXPENSE",
+      "entity": "expense",
+      "entityId": 2,
+      "createdAt": "2026-01-20T01:12:51.112Z",
+      "id": 67
+    },
+    {
+      "actorEmail": "mina@gmail.com",
+      "action": "CREATE_EXPENSE",
+      "entity": "expense",
+      "entityId": 1,
+      "createdAt": "2026-01-20T01:13:14.135Z",
+      "id": 68
+    },
+    {
+      "actorEmail": "mina@gmail.com",
+      "action": "UPDATE_EXPENSE",
+      "entity": "expense",
+      "entityId": 1,
+      "createdAt": "2026-01-20T01:13:37.629Z",
+      "id": 69
+    },
+    {
+      "actorEmail": "mina@gmail.com",
+      "action": "CREATE_EXPENSE",
+      "entity": "expense",
+      "entityId": 2,
+      "createdAt": "2026-01-20T01:13:54.193Z",
+      "id": 70
+    },
+    {
+      "actorEmail": "mina@gmail.com",
+      "action": "DELETE_EXPENSE",
+      "entity": "expense",
+      "entityId": 2,
+      "createdAt": "2026-01-20T01:13:56.441Z",
+      "id": 71
+    },
+    {
+      "actorEmail": "mina@gmail.com",
+      "action": "DELETE_EXPENSE",
+      "entity": "expense",
+      "entityId": 1,
+      "createdAt": "2026-01-20T01:14:01.087Z",
+      "id": 72
+    },
+    {
+      "actorEmail": "mina@gmail.com",
+      "action": "CREATE_EXPENSE",
+      "entity": "expense",
+      "entityId": 1,
+      "createdAt": "2026-01-20T01:14:15.435Z",
+      "id": 73
+    },
+    {
+      "actorEmail": "mina@gmail.com",
+      "action": "CREATE_EXPENSE",
+      "entity": "expense",
+      "entityId": 2,
+      "createdAt": "2026-01-20T01:14:35.774Z",
+      "id": 74
+    },
+    {
+      "actorEmail": "mina@gmail.com",
+      "action": "DELETE_EXPENSE",
+      "entity": "expense",
+      "entityId": 2,
+      "createdAt": "2026-01-20T01:14:38.160Z",
+      "id": 75
+    },
+    {
+      "actorEmail": "mina@gmail.com",
+      "action": "CREATE_EXPENSE",
+      "entity": "expense",
+      "entityId": 1,
+      "createdAt": "2026-01-20T01:22:52.373Z",
+      "id": 76
+    },
+    {
+      "actorEmail": "mina@gmail.com",
+      "action": "CREATE_EXPENSE",
+      "entity": "expense",
+      "entityId": 2,
+      "createdAt": "2026-01-20T01:23:11.671Z",
+      "id": 77
+    },
+    {
+      "actorEmail": "mina@gmail.com",
+      "action": "DELETE_EXPENSE",
+      "entity": "expense",
+      "entityId": 2,
+      "createdAt": "2026-01-20T01:23:13.874Z",
+      "id": 78
+    },
+    {
+      "actorEmail": "mina@gmail.com",
+      "action": "CREATE_EXPENSE",
+      "entity": "expense",
+      "entityId": 1,
+      "createdAt": "2026-01-20T01:28:28.554Z",
+      "id": 79
+    },
+    {
+      "actorEmail": "mina@gmail.com",
+      "action": "CREATE_EXPENSE",
+      "entity": "expense",
+      "entityId": 2,
+      "createdAt": "2026-01-20T01:28:44.707Z",
+      "id": 80
+    },
+    {
+      "actorEmail": "mina@gmail.com",
+      "action": "DELETE_EXPENSE",
+      "entity": "expense",
+      "entityId": 1,
+      "createdAt": "2026-01-20T01:28:46.536Z",
+      "id": 81
+    },
+    {
+      "actorEmail": "mina@gmail.com",
+      "action": "CREATE_EXPENSE",
+      "entity": "expense",
+      "entityId": 1,
+      "createdAt": "2026-01-20T01:29:18.577Z",
+      "id": 82
+    },
+    {
+      "actorEmail": "mina@gmail.com",
+      "action": "CREATE_EXPENSE",
+      "entity": "expense",
+      "entityId": 2,
+      "createdAt": "2026-01-20T01:29:28.101Z",
+      "id": 83
+    },
+    {
+      "actorEmail": "mina@gmail.com",
+      "action": "DELETE_EXPENSE",
+      "entity": "expense",
+      "entityId": 2,
+      "createdAt": "2026-01-20T01:29:30.094Z",
+      "id": 84
+    },
+    {
+      "actorEmail": "mina@gmail.com",
+      "action": "CREATE_EXPENSE",
+      "entity": "expense",
+      "entityId": 1,
+      "createdAt": "2026-01-20T01:32:01.112Z",
+      "id": 85
+    },
+    {
+      "actorEmail": "mina@gmail.com",
+      "action": "CREATE_EXPENSE",
+      "entity": "expense",
+      "entityId": 2,
+      "createdAt": "2026-01-20T01:32:10.506Z",
+      "id": 86
+    },
+    {
+      "actorEmail": "mina@gmail.com",
+      "action": "CREATE_EXPENSE",
+      "entity": "expense",
+      "entityId": 3,
+      "createdAt": "2026-01-20T01:32:28.208Z",
+      "id": 87
+    },
+    {
+      "actorEmail": "mina@gmail.com",
+      "action": "DELETE_EXPENSE",
+      "entity": "expense",
+      "entityId": 2,
+      "createdAt": "2026-01-20T01:32:30.866Z",
+      "id": 88
+    },
+    {
+      "actorEmail": "mina@gmail.com",
+      "action": "CREATE_EXPENSE",
+      "entity": "expense",
+      "entityId": 1,
+      "createdAt": "2026-01-20T01:36:28.810Z",
+      "id": 89
+    },
+    {
+      "actorEmail": "mina@gmail.com",
+      "action": "CREATE_EXPENSE",
+      "entity": "expense",
+      "entityId": 2,
+      "createdAt": "2026-01-20T01:36:37.410Z",
+      "id": 90
+    },
+    {
+      "actorEmail": "mina@gmail.com",
+      "action": "DELETE_EXPENSE",
+      "entity": "expense",
+      "entityId": 2,
+      "createdAt": "2026-01-20T01:36:38.971Z",
+      "id": 91
+    },
+    {
+      "actorEmail": "mina@gmail.com",
+      "action": "CREATE_EXPENSE",
+      "entity": "expense",
+      "entityId": 1,
+      "createdAt": "2026-01-20T01:43:00.601Z",
+      "id": 92
+    },
+    {
+      "actorEmail": "mina@gmail.com",
+      "action": "CREATE_EXPENSE",
+      "entity": "expense",
+      "entityId": 2,
+      "createdAt": "2026-01-20T01:43:09.505Z",
+      "id": 93
+    },
+    {
+      "actorEmail": "mina@gmail.com",
+      "action": "DELETE_EXPENSE",
+      "entity": "expense",
+      "entityId": 2,
+      "createdAt": "2026-01-20T01:43:12.252Z",
+      "id": 94
+    },
+    {
+      "actorEmail": "mina@gmail.com",
+      "action": "CREATE_EXPENSE",
+      "entity": "expense",
+      "entityId": 1,
+      "createdAt": "2026-01-20T02:09:10.513Z",
+      "id": 95
+    },
+    {
+      "actorEmail": "mina@gmail.com",
+      "action": "CREATE_EXPENSE",
+      "entity": "expense",
+      "entityId": 2,
+      "createdAt": "2026-01-20T02:09:21.292Z",
+      "id": 96
+    },
+    {
+      "actorEmail": "mina@gmail.com",
+      "action": "DELETE_EXPENSE",
+      "entity": "expense",
+      "entityId": 2,
+      "createdAt": "2026-01-20T02:09:23.264Z",
+      "id": 97
+    },
+    {
+      "actorEmail": "mina@gmail.com",
+      "action": "CREATE_EXPENSE",
+      "entity": "expense",
+      "entityId": 1,
+      "createdAt": "2026-01-20T02:09:41.456Z",
+      "id": 98
+    },
+    {
+      "actorEmail": "mina@gmail.com",
+      "action": "CREATE_EXPENSE",
+      "entity": "expense",
+      "entityId": 2,
+      "createdAt": "2026-01-20T02:09:51.145Z",
+      "id": 99
+    },
+    {
+      "actorEmail": "mina@gmail.com",
+      "action": "DELETE_EXPENSE",
+      "entity": "expense",
+      "entityId": 1,
+      "createdAt": "2026-01-20T02:09:53.310Z",
+      "id": 100
+    },
+    {
+      "actorEmail": "mina@gmail.com",
+      "action": "CREATE_EXPENSE",
+      "entity": "expense",
+      "entityId": 1,
+      "createdAt": "2026-01-20T02:20:06.168Z",
+      "id": 101
+    },
+    {
+      "actorEmail": "mina@gmail.com",
+      "action": "CREATE_EXPENSE",
+      "entity": "expense",
+      "entityId": 2,
+      "createdAt": "2026-01-20T02:20:16.223Z",
+      "id": 102
+    },
+    {
+      "actorEmail": "mina@gmail.com",
+      "action": "DELETE_EXPENSE",
+      "entity": "expense",
+      "entityId": 2,
+      "createdAt": "2026-01-20T02:20:21.372Z",
+      "id": 103
+    },
+    {
+      "actorEmail": "mina@gmail.com",
+      "action": "CREATE_EXPENSE",
+      "entity": "expense",
+      "entityId": 1,
+      "createdAt": "2026-01-22T14:10:11.852Z",
+      "id": 104
+    },
+    {
+      "actorEmail": "mina@gmail.com",
+      "action": "CREATE_EXPENSE",
+      "entity": "expense",
+      "entityId": 2,
+      "createdAt": "2026-01-22T14:10:21.537Z",
+      "id": 105
+    },
+    {
+      "actorEmail": "mina@gmail.com",
+      "action": "CREATE_EXPENSE",
+      "entity": "expense",
+      "entityId": 3,
+      "createdAt": "2026-01-22T14:10:31.252Z",
+      "id": 106
+    },
+    {
+      "actorEmail": "mina@gmail.com",
+      "action": "CREATE_EXPENSE",
+      "entity": "expense",
+      "entityId": 4,
+      "createdAt": "2026-01-22T14:10:40.831Z",
+      "id": 107
+    },
+    {
+      "actorEmail": "mina@gmail.com",
+      "action": "UPDATE_EXPENSE",
+      "entity": "expense",
+      "entityId": 2,
+      "createdAt": "2026-01-22T14:12:30.013Z",
+      "id": 108
+    },
+    {
+      "actorEmail": "mina@gmail.com",
+      "action": "DELETE_EXPENSE",
+      "entity": "expense",
+      "entityId": 2,
+      "createdAt": "2026-01-22T14:12:35.258Z",
+      "id": 109
+    },
+    {
+      "actorEmail": "mina@gmail.com",
+      "action": "CREATE_EXPENSE",
+      "entity": "expense",
+      "entityId": 1,
+      "createdAt": "2026-01-22T14:47:42.093Z",
+      "id": 110
+    },
+    {
+      "actorEmail": "mina@gmail.com",
+      "action": "CREATE_EXPENSE",
+      "entity": "expense",
+      "entityId": 2,
+      "createdAt": "2026-01-22T14:47:52.632Z",
+      "id": 111
+    },
+    {
+      "actorEmail": "mina@gmail.com",
+      "action": "DELETE_EXPENSE",
+      "entity": "expense",
+      "entityId": 1,
+      "createdAt": "2026-01-22T14:48:33.005Z",
+      "id": 112
+    },
+    {
+      "actorEmail": "mina@gmail.com",
+      "action": "CREATE_EXPENSE",
+      "entity": "expense",
+      "entityId": 1,
+      "createdAt": "2026-01-22T14:52:13.995Z",
+      "id": 113
+    },
+    {
+      "actorEmail": "mina@gmail.com",
+      "action": "CREATE_EXPENSE",
+      "entity": "expense",
+      "entityId": 2,
+      "createdAt": "2026-01-22T14:52:21.532Z",
+      "id": 114
+    },
+    {
+      "actorEmail": "mina@gmail.com",
+      "action": "DELETE_EXPENSE",
+      "entity": "expense",
+      "entityId": 1,
+      "createdAt": "2026-01-22T14:52:25.164Z",
+      "id": 115
+    },
+    {
+      "actorEmail": "mina@gmail.com",
+      "action": "CREATE_EXPENSE",
+      "entity": "expense",
+      "entityId": 1,
+      "createdAt": "2026-01-22T14:54:00.052Z",
+      "id": 116
+    },
+    {
+      "actorEmail": "mina@gmail.com",
+      "action": "CREATE_EXPENSE",
+      "entity": "expense",
+      "entityId": 2,
+      "createdAt": "2026-01-22T14:54:08.617Z",
+      "id": 117
+    },
+    {
+      "actorEmail": "mina@gmail.com",
+      "action": "DELETE_EXPENSE",
+      "entity": "expense",
+      "entityId": 1,
+      "createdAt": "2026-01-22T14:54:19.654Z",
+      "id": 118
+    },
+    {
+      "actorEmail": "mina@gmail.com",
+      "action": "CREATE_EXPENSE",
+      "entity": "expense",
+      "entityId": 1,
+      "createdAt": "2026-01-22T15:02:35.006Z",
+      "id": 119
+    },
+    {
+      "actorEmail": "mina@gmail.com",
+      "action": "CREATE_EXPENSE",
+      "entity": "expense",
+      "entityId": 2,
+      "createdAt": "2026-01-22T15:02:43.867Z",
+      "id": 120
+    },
+    {
+      "actorEmail": "mina@test.com",
+      "action": "CREATE_EXPENSE",
+      "entity": "expense",
+      "entityId": 3,
+      "createdAt": "2026-01-22T15:04:21.909Z",
+      "id": 121
+    },
+    {
+      "actorEmail": "mina@test.com",
+      "action": "CREATE_EXPENSE",
+      "entity": "expense",
+      "entityId": 4,
+      "createdAt": "2026-01-22T15:04:33.914Z",
+      "id": 122
+    },
+    {
+      "actorEmail": "mina@test.com",
+      "action": "DELETE_EXPENSE",
+      "entity": "expense",
+      "entityId": 3,
+      "createdAt": "2026-01-22T15:05:03.603Z",
+      "id": 123
+    },
+    {
+      "actorEmail": "mina@test.com",
+      "action": "CREATE_EXPENSE",
+      "entity": "expense",
+      "entityId": 1,
+      "createdAt": "2026-01-22T15:08:02.739Z",
+      "id": 124
+    },
+    {
+      "actorEmail": "mina@test.com",
+      "action": "DELETE_EXPENSE",
+      "entity": "expense",
+      "entityId": 1,
+      "createdAt": "2026-01-22T15:08:08.442Z",
+      "id": 125
+    },
+    {
+      "actorEmail": "mina@test.com",
+      "action": "CREATE_EXPENSE",
+      "entity": "expense",
+      "entityId": 1,
+      "createdAt": "2026-01-22T15:09:50.319Z",
+      "id": 126
+    },
+    {
+      "actorEmail": "mina@test.com",
+      "action": "DELETE_EXPENSE",
+      "entity": "expense",
+      "entityId": 1,
+      "createdAt": "2026-01-22T15:09:56.186Z",
+      "id": 127
+    },
+    {
+      "actorEmail": "mina@gmail.com",
+      "action": "CREATE_EXPENSE",
+      "entity": "expense",
+      "entityId": 1,
+      "createdAt": "2026-01-22T15:15:20.827Z",
+      "id": 128
+    },
+    {
+      "actorEmail": "mina@gmail.com",
+      "action": "CREATE_EXPENSE",
+      "entity": "expense",
+      "entityId": 2,
+      "createdAt": "2026-01-22T15:15:30.500Z",
+      "id": 129
+    },
+    {
+      "actorEmail": "mina@gmail.com",
+      "action": "DELETE_EXPENSE",
+      "entity": "expense",
+      "entityId": 1,
+      "createdAt": "2026-01-22T15:15:33.657Z",
+      "id": 130
+    },
+    {
+      "actorEmail": "mina@gmail.com",
+      "action": "DELETE_EXPENSE",
+      "entity": "expense",
+      "entityId": 2,
+      "createdAt": "2026-01-22T15:15:38.726Z",
+      "id": 131
+    },
+    {
+      "actorEmail": "mina@gmail.com",
+      "action": "CREATE_EXPENSE",
+      "entity": "expense",
+      "entityId": 1,
+      "createdAt": "2026-01-22T15:20:42.200Z",
+      "id": 132
+    },
+    {
+      "actorEmail": "mina@gmail.com",
+      "action": "CREATE_EXPENSE",
+      "entity": "expense",
+      "entityId": 2,
+      "createdAt": "2026-01-22T15:20:49.629Z",
+      "id": 133
+    },
+    {
+      "actorEmail": "mina@gmail.com",
+      "action": "DELETE_EXPENSE",
+      "entity": "expense",
+      "entityId": 1,
+      "createdAt": "2026-01-22T15:20:59.252Z",
+      "id": 134
+    },
+    {
+      "actorEmail": "mina@gmail.com",
+      "action": "CREATE_EXPENSE",
+      "entity": "expense",
+      "entityId": 3,
+      "createdAt": "2026-01-22T15:22:14.478Z",
+      "id": 135
+    },
+    {
+      "actorEmail": "mina@gmail.com",
+      "action": "CREATE_EXPENSE",
+      "entity": "expense",
+      "entityId": 4,
+      "createdAt": "2026-01-22T15:22:28.013Z",
+      "id": 136
+    },
+    {
+      "actorEmail": "mina@gmail.com",
+      "action": "CREATE_EXPENSE",
+      "entity": "expense",
+      "entityId": 5,
+      "createdAt": "2026-01-22T15:22:59.213Z",
+      "id": 137
+    },
+    {
+      "actorEmail": "mina@gmail.com",
+      "action": "DELETE_EXPENSE",
+      "entity": "expense",
+      "entityId": 5,
+      "createdAt": "2026-01-22T15:23:06.440Z",
+      "id": 138
+    },
+    {
+      "actorEmail": "mina@gmail.com",
+      "action": "CREATE_EXPENSE",
+      "entity": "expense",
+      "entityId": 5,
+      "createdAt": "2026-01-22T15:25:07.225Z",
+      "id": 139
+    },
+    {
+      "actorEmail": "mina@gmail.com",
+      "action": "UPDATE_EXPENSE",
+      "entity": "expense",
+      "entityId": 2,
+      "createdAt": "2026-01-22T15:25:13.014Z",
+      "id": 140
+    },
+    {
+      "actorEmail": "mina@gmail.com",
+      "action": "DELETE_EXPENSE",
+      "entity": "expense",
+      "entityId": 5,
+      "createdAt": "2026-01-22T15:25:16.974Z",
+      "id": 141
+    },
+    {
+      "actorEmail": "mina@gmail.com",
+      "action": "DELETE_EXPENSE",
+      "entity": "expense",
+      "entityId": 2,
+      "createdAt": "2026-01-22T15:25:36.896Z",
+      "id": 142
+    },
+    {
+      "actorEmail": "admin@test.com",
+      "action": "DELETE_EXPENSE",
+      "entity": "expense",
+      "entityId": 4,
+      "createdAt": "2026-01-22T15:26:59.254Z",
+      "id": 143
+    },
+    {
+      "actorEmail": "admin@test.com",
+      "action": "DELETE_EXPENSE",
+      "entity": "expense",
+      "entityId": 3,
+      "createdAt": "2026-01-22T15:27:04.784Z",
+      "id": 144
+    },
+    {
+      "actorEmail": "admin@test.com",
+      "action": "CREATE_EXPENSE",
+      "entity": "expense",
+      "entityId": 1,
+      "createdAt": "2026-01-22T15:27:16.207Z",
+      "id": 145
+    },
+    {
+      "actorEmail": "admin@test.com",
+      "action": "CREATE_EXPENSE",
+      "entity": "expense",
+      "entityId": 2,
+      "createdAt": "2026-01-22T15:27:30.396Z",
+      "id": 146
+    },
+    {
+      "actorEmail": "admin@test.com",
+      "action": "DELETE_EXPENSE",
+      "entity": "expense",
+      "entityId": 2,
+      "createdAt": "2026-01-22T15:27:42.903Z",
+      "id": 147
+    },
+    {
+      "actorEmail": "admin@test.com",
+      "action": "DELETE_EXPENSE",
+      "entity": "expense",
+      "entityId": 1,
+      "createdAt": "2026-01-22T15:27:54.254Z",
+      "id": 148
+    }
+  ],
+  "budgets": []
+}

@@ -1,0 +1,11 @@
+{
+  "name": "it354-expense-tracker",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "server": "json-server --watch db.json --port 3001"
+  },
+  "devDependencies": {
+    "json-server": "^0.17.4"
+  }
+}
