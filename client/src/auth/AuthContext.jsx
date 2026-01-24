@@ -1,5 +1,7 @@
+import React from "react";
 import { createContext, useContext, useEffect, useMemo, useState } from "react";
 import { findUserByEmail } from "../api/api";
+
 
 const AuthContext = createContext(undefined);
 

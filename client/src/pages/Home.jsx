@@ -3,6 +3,8 @@ import { Link } from "react-router-dom";
 import { useAuth } from "../auth/AuthContext";
 import { getExpenses } from "../api/api";
 import { catIcon, catLabel } from "../utils/categories";
+import React from "react";
+import { test, expect } from "vitest";
 
 function formatRSD(value) {
   const n = Number(value || 0);
@@ -15,6 +17,8 @@ export default function Home() {
   const [loading, setLoading] = useState(false);
 
   const [budget, setBudget] = useState(() => Number(localStorage.getItem("budgetRSD") || 0));
+  const [eurRate, setEurRate] = useState(null);
+
 
   useEffect(() => {
     async function load() {
@@ -29,6 +33,23 @@ export default function Home() {
     }
     load();
   }, [user]);
+
+  useEffect(() => {
+  async function loadEurRate() {
+    try {
+      const res = await fetch(
+        "https://open.er-api.com/v6/latest/RSD"
+      );
+      const data = await res.json();
+      setEurRate(data?.rates?.EUR || null);
+    } catch (error) {
+      console.error("Greška pri učitavanju EUR kursa", error);
+    }
+  }
+
+  loadEurRate();
+}, []);
+
 
   const totalAmount = useMemo(() => {
     return expenses.reduce((sum, e) => sum + Number(e.amount || 0), 0);
@@ -138,32 +159,47 @@ export default function Home() {
       </div>
 
       {/* Stats */}
-      <div className="grid gap-4 sm:grid-cols-3">
-        <div className="card">
-          <div className="text-xs uppercase tracking-wide text-gray-500 dark:text-gray-400">
-            Ukupno troškova
-          </div>
-          <div className="mt-2 text-2xl font-bold">{loading ? "…" : count}</div>
-        </div>
+<div className="grid gap-4 sm:grid-cols-4">
+  <div className="card">
+    <div className="text-xs uppercase tracking-wide text-gray-500 dark:text-gray-400">
+      Ukupno troškova
+    </div>
+    <div className="mt-2 text-2xl font-bold">
+      {loading ? "…" : count}
+    </div>
+  </div>
 
-        <div className="card">
-          <div className="text-xs uppercase tracking-wide text-gray-500 dark:text-gray-400">
-            Zbir
-          </div>
-          <div className="mt-2 text-2xl font-bold">
-            {loading ? "…" : formatRSD(totalAmount)}
-          </div>
-        </div>
+  <div className="card">
+    <div className="text-xs uppercase tracking-wide text-gray-500 dark:text-gray-400">
+      Zbir
+    </div>
+    <div className="mt-2 text-2xl font-bold">
+      {loading ? "…" : formatRSD(totalAmount)}
+    </div>
+  </div>
 
-        <div className="card">
-          <div className="text-xs uppercase tracking-wide text-gray-500 dark:text-gray-400">
-            Top kategorija
-          </div>
-          <div className="mt-3">
-            <span className="badge badge-blue">{loading ? "…" : topCategory}</span>
-          </div>
-        </div>
-      </div>
+  <div className="card">
+    <div className="text-xs uppercase tracking-wide text-gray-500 dark:text-gray-400">
+      Top kategorija
+    </div>
+    <div className="mt-3">
+      <span className="badge badge-blue">
+        {loading ? "…" : topCategory}
+      </span>
+    </div>
+  </div>
+
+  {/* ✅ NOVA FUNKCIONALNOST – eksterni API */}
+  <div className="card">
+    <div className="text-xs uppercase tracking-wide text-gray-500 dark:text-gray-400">
+      Ukupno u EUR
+    </div>
+    <div className="mt-2 text-2xl font-bold">
+      {eurRate ? `€ ${(totalAmount * eurRate).toFixed(2)}` : "—"}
+    </div>
+  </div>
+</div>
+      
 
       {/* Budget + Insights */}
       <div className="mt-4 grid gap-4 lg:grid-cols-2">
@@ -301,6 +337,5 @@ export default function Home() {
       </div>
     </div>
   );
-}
-
+} 
 

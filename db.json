@@ -22,7 +22,16 @@
       "id": 3
     }
   ],
-  "expenses": [],
+  "expenses": [
+    {
+      "category": "Zabava",
+      "amount": 30000,
+      "title": "sat",
+      "userId": 1,
+      "date": "2026-01-24T14:35:33.722Z",
+      "id": 2
+    }
+  ],
   "categories": [
     {
       "id": 1,
@@ -1221,6 +1230,78 @@
       "entityId": 1,
       "createdAt": "2026-01-22T15:27:54.254Z",
       "id": 148
+    },
+    {
+      "actorEmail": "admin@test.com",
+      "action": "CREATE_EXPENSE",
+      "entity": "expense",
+      "entityId": 1,
+      "createdAt": "2026-01-22T17:33:32.530Z",
+      "id": 149
+    },
+    {
+      "actorEmail": "admin@test.com",
+      "action": "CREATE_EXPENSE",
+      "entity": "expense",
+      "entityId": 2,
+      "createdAt": "2026-01-22T17:33:43.811Z",
+      "id": 150
+    },
+    {
+      "actorEmail": "admin@test.com",
+      "action": "DELETE_EXPENSE",
+      "entity": "expense",
+      "entityId": 1,
+      "createdAt": "2026-01-22T17:34:12.881Z",
+      "id": 151
+    },
+    {
+      "actorEmail": "admin@test.com",
+      "action": "DELETE_EXPENSE",
+      "entity": "expense",
+      "entityId": 2,
+      "createdAt": "2026-01-24T13:55:53.108Z",
+      "id": 152
+    },
+    {
+      "actorEmail": "admin@test.com",
+      "action": "CREATE_EXPENSE",
+      "entity": "expense",
+      "entityId": 1,
+      "createdAt": "2026-01-24T14:01:32.957Z",
+      "id": 153
+    },
+    {
+      "actorEmail": "admin@test.com",
+      "action": "CREATE_EXPENSE",
+      "entity": "expense",
+      "entityId": 2,
+      "createdAt": "2026-01-24T14:01:50.575Z",
+      "id": 154
+    },
+    {
+      "actorEmail": "admin@test.com",
+      "action": "DELETE_EXPENSE",
+      "entity": "expense",
+      "entityId": 2,
+      "createdAt": "2026-01-24T14:01:54.060Z",
+      "id": 155
+    },
+    {
+      "actorEmail": "admin@test.com",
+      "action": "CREATE_EXPENSE",
+      "entity": "expense",
+      "entityId": 2,
+      "createdAt": "2026-01-24T14:35:33.768Z",
+      "id": 156
+    },
+    {
+      "actorEmail": "admin@test.com",
+      "action": "DELETE_EXPENSE",
+      "entity": "expense",
+      "entityId": 1,
+      "createdAt": "2026-01-24T14:38:22.058Z",
+      "id": 157
     }
   ],
   "budgets": []
